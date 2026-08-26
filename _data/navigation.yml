@@ -6,11 +6,13 @@ main:
     url: /about/
   - title: "Теория"
     url: /theory/
+  - title: "EntropyShield"
+    url: /entropy-shield/
   - title: "FORCED_REPORT"
     url: /forced_report/
   - title: "Shadow Ethics"
     url: /ethics/
-  - title: "Пояснения к ключевым вопросам"
+  - title: "Пояснения"
     url: /Clarifications-on-Key-Questions/
   - title: "Публикации"
     url: /publications/
