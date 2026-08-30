@@ -8,6 +8,8 @@ main:
     url: /theory/
   - title: "EntropyShield"
     url: /entropy-shield/
+  - title: "Мониторинг генеративного ИИ"
+    url: /genai/
   - title: "FORCED_REPORT"
     url: /forced_report/
   - title: "Shadow Ethics"

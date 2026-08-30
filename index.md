@@ -35,7 +35,6 @@ author_profile: true
 - **Фазы 1–2 завершены:** DCGAN (CIFAR-10) — Precision/Recall 100%, FPR=0; LLM Gateway — FPR=0, оверхед <5 мс
 - **Фаза 3:** InceptionV3 + WGAN-GP (CPU готово, GPU прогоны)
 - **Следующий шаг:** пилот с LLM-провайдером (Q2 2027)
-- **Целевой ARR:** $1M к Q4 2027, $3-5M к Q2 2028
 
 [Подробнее →](/genai)
 
@@ -84,7 +83,7 @@ author_profile: true
 | EntropyShield — адаптация под Enterprise | ⏳ Требует команды |
 | FORCED_REPORT — проспективная валидация | ⏳ Поиск клинических партнёров |
 | GenAI-мониторинг (Фазы 1–2) | ✅ Завершены |
-| GenAI-мониторинг (Фаза 3) | 🟡 CPU готов, GPU прогоны |
+| GenAI-мониторинг (Фаза 3) | ✅ CPU готов, 🟡 GPU прогоны |
 
 ---
 
