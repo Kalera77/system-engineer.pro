@@ -136,7 +136,7 @@ All six principles are formally verified **in a single Coq module** `FormalEthic
 
 ## Theoretical Foundation
 
-The full theoretical foundation of Shadow Ethics is derived from the axiomatics of the cognitive shadow theory. For details, see the [Theory](/theory) section.
+The full theoretical foundation of Shadow Ethics is derived from the axiomatics of the cognitive shadow theory. For details, see the [Theory](/en/theory) section.
 
 ---
 

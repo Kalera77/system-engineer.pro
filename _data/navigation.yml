@@ -33,11 +33,15 @@ en:
     url: /en/about/
   - title: "Theory"
     url: /en/theory/
+  - title: "EntropyShield"
+    url: /en/entropy-shield/
+  - title: "GenAI Monitoring"
+    url: /en/genai/
   - title: "FORCED_REPORT"
     url: /en/forced_report/
   - title: "Shadow Ethics"
     url: /en/ethics/
-  - title: "Clarifications on Key Questions"
+  - title: "Clarifications"
     url: /en/Clarifications-on-Key-Questions/
   - title: "Publications"
     url: /en/publications/

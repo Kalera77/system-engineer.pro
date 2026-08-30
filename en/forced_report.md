@@ -114,7 +114,7 @@ If you are interested in commercialisation of the protocol:
 
 ## Theoretical Foundation
 
-The FORCED_REPORT protocol is a direct implementation of the cognitive shadow theory. The formal justification is derived from the axiomatics (Theorems 1′, 9, Postulate P1) and Shadow Ethics principles. For details, see the [Theory](/theory) section.
+The FORCED_REPORT protocol is a direct implementation of the cognitive shadow theory. The formal justification is derived from the axiomatics (Theorems 1′, 9, Postulate P1) and Shadow Ethics principles. For details, see the [Theory](/en/theory) section.
 
 ---
 

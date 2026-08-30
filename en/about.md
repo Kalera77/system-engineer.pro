@@ -1,81 +1,96 @@
 ---
 title: "About"
-permalink: /about/
+permalink: /en/about/
 layout: single
 author_profile: true
 ---
 
-**Systems Engineer.**  
-Working at the intersection of neuroscience, formal logic, clinical practice, and ethics.
+**Systems Engineer.**
 
-My professional task is to design and verify tools for diagnosing consciousness. I am not a neuroscientist or a clinician. My role is to formalize the boundaries of what can be known about consciousness and to propose practical diagnostic methods within those boundaries.
+I develop formal models, verify them in Coq/TLA⁺, and implement them as production code (Rust, Python).
 
----
-
-## Interdisciplinary Approach
-
-Specialists see the problem from within their own discipline:
-
-- Neuroscientist → synapses
-- Clinician → symptoms
-- Mathematician → equations
-
-I see the system as a whole and build tools at the intersections of disciplines. That is where solutions emerge that are invisible from inside any single discipline.
+I work on problems that require building formal guarantees for complex systems. Application areas — cybersecurity, medical diagnostics, AI monitoring.
 
 ---
 
-## Project: Cognitive Shadow Theory
+## Projects
 
-### Formal Core
-- **10 theorems**, **29 axioms**
-- Verified in **Coq 8.18+** (CIC, constructive, without classical logic)
-- **TLA⁺** — invariant checking on 100% of states
-- **27 Coq modules**, all theorems proven
+### 🛡️ EntropyShield CIA Platform
 
-### Empirical Validation
-- **265,956 EEG epochs** from 9 independent datasets
-- **AUC = 0.947** for LIS vs healthy (GroupKFold)
-- **AUC = 0.887** under cross-population validation
-- **Specificity confirmed:** AUC ≈ 0.5 for control tasks
+Autonomous cybersecurity platform with formal guarantees. Threat detection via behavioural entropy, attack prediction before completion.
 
-### Clinical Protocol FORCED_REPORT
-- **3 independent channels:** BCI, pupillary reflex, neurofeedback
-- **Diagnostic rule:** Σbᵢ ≥ 2 → LIS
-- **Formally verified** in Coq
-- **Patent application filed** (18 claims, 3 independent)
+- **Status:** prototype built, ready for pilot deployments
+- **Codebase:** 200+ thousand lines (Rust + Python)
+- **Patent application:** No. 2026124758 filed 12.08.2026
+- **Key results:** AUC 0.988, FP=0, 90.3% Atomic Red Team
+- **Next step:** Enterprise environment adaptation, finding pilot partners
 
-### Shadow Ethics
-- **6 principles** as architectural invariants
-- Derived from system dynamics (violation → collapse)
-- Formally verified in Coq and TLA⁺
+[Learn more →](/en/entropy-shield)
+
+
+### 🧠 Cognitive Shadow Theory + FORCED_REPORT
+
+Formal theory of consciousness with empirical validation and a clinical protocol for LIS diagnosis.
+
+- **Formal core:** 10 theorems, 29 axioms, verified in Coq 8.18+
+- **Empirical validation:** 265,956 EEG epochs from 9 datasets
+- **Key results:** AUC 0.947 for LIS vs healthy, AUC 0.887 cross‑population
+- **Clinical protocol:** FORCED_REPORT — 3 independent channels (BCI, pupil, neurofeedback)
+- **Patent application:** filed (18 claims, 3 independent)
+- **Next step:** prospective validation with clinical partners
+
+[Learn more →](/en/forced_report) | [Theory →](/en/theory)
+
+
+### 🤖 Generative AI Monitoring (GenAI)
+
+The same entropy approach (Theorem 3.9) applied to detect degradation of generative models.
+
+- **Phases 1–2 completed:** DCGAN on CIFAR‑10 (Precision/Recall 100%, FPR=0), LLM monitoring (hallucinations, templating)
+- **LLM Gateway:** FPR=0, overhead <5 ms
+- **Phase 3:** InceptionV3 + WGAN‑GP (CPU validation done, GPU runs being prepared)
+- **Next step:** pilot with an LLM provider (Q2 2027)
+
+[Learn more →](/en/genai)
+
+
+### ⚖️ Shadow Ethics
+
+6 principles of cognitive system ethics as architectural invariants. Derived from system dynamics (violation → collapse). Formally verified in Coq and TLA⁺.
+
+[Learn more →](/en/ethics)
 
 ---
 
-## Project Status (July 2026)
+## Current project status
 
-| Stage | Status |
-|-------|--------|
-| Formal verification | ✅ Complete (27 Coq modules) |
-| Empirical validation | ✅ Performed |
-| Article in eLife | ⏳ planned submission |
+| Component | Status |
+|-----------|--------|
+| Formal verification (Coq) | ✅ Complete (27 modules) |
+| Empirical validation (EEG) | ✅ Performed |
 | Preprint (Zenodo) | ✅ Published (DOI: 10.5281/zenodo.21322891) |
-| Patent application | ✅ Filed (18 claims) |
-| Prospective validation | ⏳ Seeking clinical partners |
+| Patent applications (2) | ✅ Filed |
+| EntropyShield — prototype | ✅ Built, ready for pilots |
+| EntropyShield — Enterprise adaptation | ⏳ Needs a team (3–6 months) |
+| FORCED_REPORT — prospective validation | ⏳ Seeking clinical partners |
+| GenAI monitoring (Phases 1–2) | ✅ Completed |
+| GenAI monitoring (Phase 3) | ✅ CPU ready, 🟡 GPU runs |
+| Journal article submission | ⏳ Planned |
 
 ---
 
-## Philosophical Essays
+## Philosophical essays
 
-- **Incomprehensibility as a Gift** — accepting incompleteness of formalization as a condition of freedom.
+- **Incomprehensibility as a Gift** — accepting incompleteness of formalisation as a condition of freedom.
 - **The Book of Questions** — systems thinking and the art of asking questions.
 
 ---
 
-## Working Principles
+## Working principles
 
 - **Openness** — code, data, and proofs are available for verification.
 - **Honesty** — direct acknowledgment of the theory’s boundaries and limitations.
-- **Dialogue** — rejection of “guru” posturing in favor of interdisciplinary discussion.
+- **Dialogue** — discussion, not “guru” posturing.
 - **Collaboration** — invitation to joint work.
 
 ---

@@ -1,10 +1,9 @@
 ---
 title: "Cognitive Shadow Theory"
-permalink: /theory/
+permalink: /en/theory/
 layout: single
 author_profile: true
 ---
-
 
 > *"The inscrutability of qualia is not a mystical mystery, but a direct physical consequence of the impossibility of measuring a non‑equilibrium chemical process without stopping it. We cannot copy a flame without extinguishing the candle."*
 
@@ -197,7 +196,7 @@ Shadow Ethics are not external constraints, but **architectural invariants** who
 | **5** | Preservation of adaptive diversity | Monitoring `mutual_info`; `HALT_RESONANCE` |
 | **6** | Restriction on pure awareness | Prohibition of external observation without consent |
 
-For details, see the separate [Shadow Ethics](/ethics) section.
+For details, see the separate [Shadow Ethics](/en/ethics) section.
 
 ---
 
@@ -209,7 +208,21 @@ For details, see the separate [Shadow Ethics](/ethics) section.
 - **Formally verified** in Coq (module `ForcedReportDecision.v`)
 - **Patent application filed** with Rospatent (18 claims, 3 independent)
 
-For details, see the separate [FORCED_REPORT](/forced_report) section.
+For details, see the separate [FORCED_REPORT](/en/forced_report) section.
+
+---
+
+## 5.1. Applications: EntropyShield and GenAI Monitoring
+
+The same formal framework (Theorems 3.9, 4, 10) has been used to build two practical systems:
+
+**EntropyShield CIA Platform** — a cybersecurity system that detects and predicts attacks via behavioural entropy. It operates without signatures or ML, and is formally proven to detect any parasitic activity. Key results: AUC 0.988, FP=0, 90.3% Atomic Red Team coverage.
+
+**Generative AI Monitoring** — applies the same entropy formula to detect mode collapse, hallucinations, and templating in LLMs and GANs. Phases 1–2 completed: DCGAN (Precision/Recall 100%), LLM Gateway with <5 ms overhead and FPR=0.
+
+Both systems are direct implementations of the theory and share the same verified Coq modules.
+
+For details, see [EntropyShield](/en/entropy-shield) and [GenAI Monitoring](/en/genai).
 
 ---
 
