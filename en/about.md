@@ -1,104 +1,45 @@
 ---
-title: "About"
-permalink: /en/about/
+title: "About Me"
+permalink: /about/
 layout: single
 author_profile: true
 ---
 
-**Systems Engineer.**
+I am a system engineer and independent researcher working at the intersection of formal methods, machine learning, and cybersecurity. I develop mathematical models, rigorously verify them in Coq/TLA⁺, and implement them as production-grade code (Rust, Python).
 
-I develop formal models, verify them in Coq/TLA⁺, and implement them as production code (Rust, Python).
+### My Philosophy: A Scalpel, Not a Swiss Army Knife
+I do not believe in "silver bullets" in IT. Attempting to build a system that "does everything" leads to diluted focus, hidden vulnerabilities, and false promises. 
 
-I work on problems that require building formal guarantees for complex systems. Application areas — cybersecurity, medical diagnostics, AI monitoring.
+Instead, I build **specialized tools** that solve specific, expensive problems by leveraging fundamental mathematical laws:
+1. **The Problem:** AI agents loop endlessly and burn through token budgets.  
+   **The Solution:** Predict structural collapse 14 steps in advance + active intervention.
+2. **The Problem:** ML threat detectors require massive training data and yield high false-positive rates (FPR).  
+   **The Solution:** Zero-shot detection based on pure mathematics (0% FPR on whitelists).
+3. **The Problem:** Threat responses are irreversible and disrupt critical business processes.  
+   **The Solution:** Reversible isolation with TTL (the principle of "quarantine, not execution").
+4. **The Problem:** "Black box" decision-making in AI and cybersecurity.  
+   **The Solution:** Full explainability ($H_0$, $M$, $T$) backed by formal verification in Coq.
 
----
+### Core Principles
+- **Openness:** Code, data, and formal proofs are available for independent verification. Science must be reproducible.
+- **Honesty:** Direct acknowledgment of the boundaries and limitations of developed models. For example, the entropy-based method perfectly detects *structural collapse* (loss of behavioral diversity) but is explicitly *not* designed to replace RAG or fact-checkers for *factual hallucinations* in LLMs.
+- **Dialogue:** Constructive discussion on equal footing, avoiding a "guru" stance.
+- **Collaboration:** An open invitation to joint research and development.
 
-## Projects
+### Projects
+- 🛡️ **[EntropyShield CIA Platform](/entropy-shield)**: Autonomous cyber defense with formal guarantees.
+- 🤖 **[GenAI Monitoring](/genai)**: Predicting degradation in GANs, LLMs, and AI agents.
+- 🧠 **[Cognitive Shadow Theory + FORCED_REPORT](/forced_report)**: Formal theory of consciousness and a clinical LIS diagnosis protocol.
+- ⚖️ **[Shadow Ethics](/ethics)**: 6 ethical principles of cognitive systems as architectural invariants.
 
-### 🛡️ EntropyShield CIA Platform
+### Books & Essays
+- **"Incomprehensibility as a Gift"**: On accepting the incompleteness of formalization as a condition for freedom and protection against systemic control.
+- **"The Book of Questions"**: On systems thinking and the art of asking the right questions.
 
-Autonomous cybersecurity platform with formal guarantees. Threat detection via behavioural entropy, attack prediction before completion.
+### Contacts
+If you see the value in formal guarantees and want to discuss a pilot deployment or joint research, I am open to dialogue.
 
-- **Status:** prototype built, ready for pilot deployments
-- **Codebase:** 200+ thousand lines (Rust + Python)
-- **Patent application:** No. 2026124758 filed 12.08.2026
-- **Key results:** AUC 0.988, FP=0, 90.3% Atomic Red Team
-- **Next step:** Enterprise environment adaptation, finding pilot partners
-
-[Learn more →](/en/entropy-shield)
-
-
-### 🧠 Cognitive Shadow Theory + FORCED_REPORT
-
-Formal theory of consciousness with empirical validation and a clinical protocol for LIS diagnosis.
-
-- **Formal core:** 10 theorems, 29 axioms, verified in Coq 8.18+
-- **Empirical validation:** 265,956 EEG epochs from 9 datasets
-- **Key results:** AUC 0.947 for LIS vs healthy, AUC 0.887 cross‑population
-- **Clinical protocol:** FORCED_REPORT — 3 independent channels (BCI, pupil, neurofeedback)
-- **Patent application:** filed (18 claims, 3 independent)
-- **Next step:** prospective validation with clinical partners
-
-[Learn more →](/en/forced_report) | [Theory →](/en/theory)
-
-
-### 🤖 Generative AI Monitoring (GenAI)
-
-The same entropy approach (Theorem 3.9) applied to detect degradation of generative models.
-
-- **Phases 1–2 completed:** DCGAN on CIFAR‑10 (Precision/Recall 100%, FPR=0), LLM monitoring (hallucinations, templating)
-- **LLM Gateway:** FPR=0, overhead <5 ms
-- **Phase 3:** InceptionV3 + WGAN‑GP (CPU validation done, GPU runs being prepared)
-- **Next step:** pilot with an LLM provider (Q2 2027)
-
-[Learn more →](/en/genai)
-
-
-### ⚖️ Shadow Ethics
-
-6 principles of cognitive system ethics as architectural invariants. Derived from system dynamics (violation → collapse). Formally verified in Coq and TLA⁺.
-
-[Learn more →](/en/ethics)
-
----
-
-## Current project status
-
-| Component | Status |
-|-----------|--------|
-| Formal verification (Coq) | ✅ Complete (27 modules) |
-| Empirical validation (EEG) | ✅ Performed |
-| Preprint (Zenodo) | ✅ Published (DOI: 10.5281/zenodo.21322891) |
-| Patent applications (2) | ✅ Filed |
-| EntropyShield — prototype | ✅ Built, ready for pilots |
-| EntropyShield — Enterprise adaptation | ⏳ Needs a team (3–6 months) |
-| FORCED_REPORT — prospective validation | ⏳ Seeking clinical partners |
-| GenAI monitoring (Phases 1–2) | ✅ Completed |
-| GenAI monitoring (Phase 3) | ✅ CPU ready, 🟡 GPU runs |
-| Journal article submission | ⏳ Planned |
-
----
-
-## Philosophical essays
-
-- **Incomprehensibility as a Gift** — accepting incompleteness of formalisation as a condition of freedom.
-- **The Book of Questions** — systems thinking and the art of asking questions.
-
----
-
-## Working principles
-
-- **Openness** — code, data, and proofs are available for verification.
-- **Honesty** — direct acknowledgment of the theory’s boundaries and limitations.
-- **Dialogue** — discussion, not “guru” posturing.
-- **Collaboration** — invitation to joint work.
-
----
-
-## Contact
-
-📧 **Email:** kalera77@gmail.com  
-🔗 **GitHub:** [github.com/Kalera77](https://github.com/Kalera77)  
-🆔 **ORCID:** [0009-0003-0610-5137](https://orcid.org/0009-0003-0610-5137)  
-
+📧 Email: [kalera77@gmail.com](mailto:kalera77@gmail.com)  
+🔗 GitHub: [github.com/Kalera77](https://github.com/Kalera77)  
+🆔 ORCID: [0009-0003-0610-5137](https://orcid.org/0009-0003-0610-5137)  
 📄 [All materials in the repository](https://github.com/Kalera77/cognitive-shadow-theory)
